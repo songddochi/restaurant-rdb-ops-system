@@ -1,4 +1,4 @@
-# Restaurant Ops 3NF RDB & Demand Analytics System
+# Commercial F&B Operations 3NF RDB & Demand Analytics System
 
 > **Relational Data Modeling (3NF) · Data Dictionary · Parameterized SQL · External-Variable Enrichment**
 
@@ -6,7 +6,7 @@
 
 ## 1. Problem & Objective
 
-행궁동 양식 레스토랑(마이미마)의 레시피·식자재·거래처 데이터가 수기 장부로 관리되고 있었으며, 기존 POS 시스템은 단순 매출만 기록할 뿐 **날씨·지역 행사·고객 리뷰 반응 등 외부 복합 변수**를 결합할 수 없었습니다.
+오프라인 F&B 매장 운영 과정에서 레시피·식자재·거래처 데이터가 수기 장부로 관리되고 있었으며, 기존 POS 시스템은 단순 매출만 기록할 뿐 **날씨·지역 행사·고객 리뷰 반응 등 외부 복합 변수**를 결합할 수 없었습니다.
 
 이를 해결하기 위해 **3차 정규화(3NF) 기반의 8개 핵심 테이블 RDB 아키텍처**를 설계하고, 외부 변수를 결합한 SQL 매개변수 쿼리를 구축하여 **발주 오차 20% 이상 개선 및 식자재 폐기율 약 15~20% 감소**를 달성했습니다.
 
